@@ -182,8 +182,8 @@ def build():
     columns = [
         ["Asia", "Africa"],
         ["Middle East", "Oceania"],
-        ["Europe"],
-        ["Americas", "Economy/Technology"],
+        ["Europe", "Economy/Technology"],
+        ["Americas"],
     ]
     by_region = {r: [s for s in STORIES if s[1] == r] for r in SECTIONS}
     x_positions = [42, 278, 514, 750]
